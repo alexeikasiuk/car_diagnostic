@@ -1,16 +1,18 @@
-# car_diagnostic
+# Car Diagnostic App
 
-A new Flutter project.
+Flutter application for car diagnostics via OBD2 Bluetooth adapter.
 
-## Getting Started
+## Features
+- Bluetooth device connection
+- Real-time car data reading
+- Error code diagnostics
 
-This project is a starting point for a Flutter application.
+## Technologies
+- Flutter
+- Dart
+- Bluetooth LE
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup
+```bash
+flutter pub get
+flutter run
